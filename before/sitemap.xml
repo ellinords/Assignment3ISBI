@@ -5,24 +5,24 @@
         <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <!-- STANDARDVÄRDE FÖR PROIRITY ÄR 0.5, JUSTERA VÄRDEN? -->
-        <priority>0.6</priority>
+        <priority>0.5</priority>
     </url>
     <url>
         <loc>file:///Users/nilsdenward/Desktop/Skola/DSV/ISBI/Assignment3ISBI/about_us.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>1.0</priority>
+        <priority>0.5</priority>
     </url>
         <url>
         <loc>file:///Users/nilsdenward/Desktop/Skola/DSV/ISBI/Assignment3ISBI/our_products.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.5</priority>
     </url>
         <url>
         <loc>file:///Users/nilsdenward/Desktop/Skola/DSV/ISBI/Assignment3ISBI/accomplishments.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.5</priority>
     </url>
 </urlset>
